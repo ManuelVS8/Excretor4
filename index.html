@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
     <meta name="google" content="notranslate">
-    <title>Aparato digestivo</title>
+    <title>Aparato excretor</title>
     <link rel="icon" type="image/x-icon" href="https://raw.githubusercontent.com/ManuelVS8/Audios-juegos-SCIENCE/refs/heads/main/icono.ico">
     <style>
         * { box-sizing: border-box; margin:0; padding:0; }
@@ -197,12 +197,12 @@
     <!-- ===== PANTALLA INICIO ===== -->
     <section class="screen active" id="startScreen">
         <header>
-            <h1 id="startTitle">Aparato digestivo</h1>
-            <div class="subtitle" id="startSubtitle">Órganos y funcionamiento del aparato digestivo</div>
+            <h1 id="startTitle">Aparato excretor</h1>
+            <div class="subtitle" id="startSubtitle">Órganos y funcionamiento del aparato excretor</div>
         </header>
         <div class="start-content">
             <div class="advice-box" id="startAdvice">
-                El aparato digestivo se encarga de <span class="highlight-keyword">digerir</span> los alimentos y absorber <span class="highlight-keyword">nutrientes</span>, para llevarlos a la sangre y que llegue a todas las partes del cuerpo<br><strong style="display:block;margin-top:.5rem;text-align:center;">¡Ánimo!</strong>
+                Mediante la <span class="highlight-keyword">excreción</span>, eliminamos los <span class="highlight-keyword">desechos</span> de nuestro cuerpo. En este caso, veremos el <span class="highlight-keyword">sistema urinario</span>, por el que eliminamos los desechos contenidos en la sangre. Aprende con este juego.<br><strong style="display:block;margin-top:.5rem;text-align:center;">¡Ánimo!</strong>
             </div>
             <button class="btn btn-primary" id="playBtn">Comenzar</button>
             <img class="start-image" src="https://raw.githubusercontent.com/ManuelVS8/Efectos_audio/refs/heads/main/Ni%C3%B1os.png" alt="Niños aprendiendo">
@@ -226,7 +226,7 @@
     <!-- ===== PANTALLA RESUMEN ===== -->
     <section class="screen" id="summaryScreen">
         <header>
-            <h1 id="summaryTitle">Aparato digestivo</h1>
+            <h1 id="summaryTitle">Aparato excretor. Sistema urinario</h1>
         </header>
         <div class="summary-wrapper">
             <div class="summary-container" id="accordionContainer"></div>
@@ -237,7 +237,7 @@
     <!-- ===== PANTALLA JUEGO 1: HOTSPOT ===== -->
     <section class="screen" id="game1Screen">
         <header>
-            <h1 id="game1Title">Identifica las partes del aparato digestivo</h1>
+            <h1 id="game1Title">Identifica las partes del aparato excretor</h1>
         </header>
         <div class="game-info">
             <div class="timer" id="timerDisplay">00:00.00</div>
@@ -245,13 +245,13 @@
         </div>
         <div class="game1-wrapper">
             <div class="word-display">
-                <span id="game1WordText">Boca</span>
+                <span id="game1WordText">Riñones</span>
                 <button class="btn-play-word" id="btnPlayWord" title="Escuchar">
                     <svg viewBox="0 0 24 24" fill="#fff"><polygon points="6,4 20,12 6,20"></polygon></svg>
                 </button>
             </div>
             <div class="digestive-image-wrapper" id="digestiveImageWrapper">
-                <img id="digestiveImg" src="https://raw.githubusercontent.com/ManuelVS8/Audios-juegos-SCIENCE/refs/heads/main/C_MEDIO4/Nutrcici%C3%B3n%20y%20reporducci%C3%B3n/DIgestivo_juego2.png" alt="Aparato digestivo">
+                <img id="digestiveImg" src="https://raw.githubusercontent.com/ManuelVS8/Audios-juegos-SCIENCE/refs/heads/main/C_MEDIO4/Nutrcici%C3%B3n%20y%20reporducci%C3%B3n/Excretor_juego1.png" alt="Aparato excretor">
                 <div id="hotspotsContainer" class="hotspots-container"></div>
             </div>
         </div>
@@ -260,7 +260,7 @@
     <!-- ===== PANTALLA JUEGO 2: ORDENAR FASES ===== -->
     <section class="screen" id="game2Screen">
         <header>
-            <h1 id="game2Title">¿Cómo funciona el aparato digestivo?</h1>
+            <h1 id="game2Title">¿Cómo funciona el aparato excretor?</h1>
             <div class="subtitle" id="game2Subtitle">Ordena las fases</div>
         </header>
         <div class="game-info">
@@ -276,7 +276,7 @@
     <!-- ===== PANTALLA FINAL ===== -->
     <section class="screen" id="finalScreen">
         <header>
-            <h1 class="final-title" id="finalTitle">Aparato digestivo</h1>
+            <h1 class="final-title" id="finalTitle">La excreción. Sistema urinario</h1>
         </header>
         <div class="results">
             <div id="trophyDiv" class="trophy hidden">🏆</div>
@@ -307,7 +307,7 @@
 /* ====================================================
    CONFIGURACIÓN GLOBAL
 ===================================================== */
-const SHEET_NAME = "Digestivo";
+const SHEET_NAME = "Excretor";
 const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbySozGzYN6I05vEc8CmPpruwmmovw8TNa8rnsrIaSn9W_uXMf7WIIFW_I-ipLskfGnx/exec";
 
 /* ====================================================
@@ -315,26 +315,16 @@ const APP_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbySozGzYN6I05vEc
 ===================================================== */
 const game1Data = {
     es: [
-        { text:"Glándulas salivales", coords:[637,9,788,147] },
-        { text:"Faringe", coords:[640,184,789,323] },
-        { text:"Esófago", coords:[646,361,796,500] },
-        { text:"Estómago", coords:[638,538,789,678] },
-        { text:"Hígado", coords:[75,449,224,588] },
-        { text:"Páncreas", coords:[80,663,230,803] },
-        { text:"Intestino delgado", coords:[634,707,784,848] },
-        { text:"Intestino grueso", coords:[81,845,230,984] },
-        { text:"Ano", coords:[538,876,688,1017] }
+        { text:"Riñones", coords:[649,276,829,439] },
+        { text:"Uréteres", coords:[635,664,817,826] },
+        { text:"Vejiga", coords:[44,603,226,764] },
+        { text:"Uretra", coords:[44,834,226,999] }
     ],
     en: [
-        { text:"Salivary glands", coords:[637,9,788,147] },
-        { text:"Pharynx", coords:[640,184,789,323] },
-        { text:"Oesophagus", coords:[646,361,796,500] },
-        { text:"Stomach", coords:[638,538,789,678] },
-        { text:"Liver", coords:[75,449,224,588] },
-        { text:"Pancreas", coords:[80,663,230,803] },
-        { text:"Small intestine", coords:[634,707,784,848] },
-        { text:"Large intestine", coords:[81,845,230,984] },
-        { text:"Anus", coords:[538,876,688,1017] }
+        { text:"Kidneys", coords:[649,276,829,439] },
+        { text:"Ureters", coords:[635,664,817,826] },
+        { text:"Bladder", coords:[44,603,226,764] },
+        { text:"Urethra", coords:[44,834,226,999] }
     ]
 };
 
@@ -343,22 +333,18 @@ const game1Data = {
 ===================================================== */
 const game2Data = {
     es: [
-        "El alimento entra en la boca y, con los dientes y la saliva, se forma el bolo alimenticio",
-        "El bolo alimenticio pasa por la faringe, el esófago y llega al estómago",
-        "El bolo alimenticio se mezcla con los jugos del estómago y se convierte en una papilla",
-        "La papilla pasa al intestino delgado y se mezcla con los jugos del hígado y del páncreas y se separan los nutrientes",
-        "Los nutrientes pasan a la sangre",
-        "Los desechos pasan al intestino grueso se convierten en heces",
-        "Las heces se expulsan por el ano"
+        "La sangre llega a los riñones por los vasos sanguíneos",
+        "Los riñones limpian la sangre y separan las sustancias de desecho",
+        "Con el exceso de agua y las sustancias de desecho se forma la orina",
+        "La orina baja por los uréteres y se almacena en la vejiga",
+        "Cuando la vejiga está llena, expulsamos la orina por la uretra"
     ],
     en: [
-        "Food enters the mouth and, with teeth and saliva, forms the food bolus",
-        "The food bolus passes through the pharynx, oesophagus and reaches the stomach",
-        "The food bolus mixes with stomach juices and becomes a paste",
-        "The paste passes into the small intestine and mixes with liver and pancreas juices where nutrients are separated",
-        "Nutrients pass into the blood",
-        "Waste passes to the large intestine and becomes faeces",
-        "Faeces are expelled through the anus"
+        "Blood reaches the kidneys through the blood vessels",
+        "The kidneys clean the blood and separate the waste substances",
+        "With the excess water and waste substances, urine is formed",
+        "Urine goes down through the ureters and is stored in the bladder",
+        "When the bladder is full, we expel urine through the urethra"
     ]
 };
 
@@ -368,49 +354,45 @@ const game2Data = {
 const summaryData = {
     es: [
         {
-            heading: "1. Ingestión:",
+            heading: "Filtración:",
             items: [
-                "El alimento entra en la boca y, con los dientes y la saliva, se forma el bolo alimenticio",
-                "El bolo alimenticio pasa por la faringe, el esófago y llega al estómago"
+                "La sangre llega a los riñones por los vasos sanguíneos.",
+                "Los riñones limpian la sangre y separan las sustancias de desecho.",
+                "Con el exceso de agua y las sustancias de desecho se forma la orina."
             ]
         },
         {
-            heading: "2. Digestión:",
+            heading: "Transporte y almacenamiento:",
             items: [
-                "El bolo alimenticio se mezcla con los jugos del estómago y se convierte en una papilla",
-                "La papilla pasa al intestino delgado y se mezcla con los jugos del hígado y del páncreas y se separan los nutrientes"
+                "La orina baja por los uréteres y se almacena en la vejiga."
             ]
         },
         {
-            heading: "3. Absorción y expulsión:",
+            heading: "Eliminación:",
             items: [
-                "Los nutrientes pasan a la sangre",
-                "Los desechos pasan al intestino grueso se convierten en heces",
-                "Las heces se expulsan por el ano"
+                "Cuando la vejiga está llena, expulsamos la orina por la uretra."
             ]
         }
     ],
     en: [
         {
-            heading: "1. Ingestion:",
+            heading: "Filtration:",
             items: [
-                "Food enters the mouth and, with teeth and saliva, forms the food bolus",
-                "The food bolus passes through the pharynx, oesophagus and reaches the stomach"
+                "Blood reaches the kidneys through the blood vessels.",
+                "The kidneys clean the blood and separate the waste substances.",
+                "With the excess water and waste substances, urine is formed."
             ]
         },
         {
-            heading: "2. Digestion:",
+            heading: "Transport and storage:",
             items: [
-                "The food bolus mixes with stomach juices and becomes a paste",
-                "The paste passes into the small intestine and mixes with liver and pancreas juices where nutrients are separated"
+                "Urine goes down through the ureters and is stored in the bladder."
             ]
         },
         {
-            heading: "3. Absorption and expulsion:",
+            heading: "Elimination:",
             items: [
-                "Nutrients pass into the blood",
-                "Waste passes to the large intestine and becomes faeces",
-                "Faeces are expelled through the anus"
+                "When the bladder is full, we expel urine through the urethra."
             ]
         }
     ]
@@ -421,20 +403,20 @@ const summaryData = {
 ===================================================== */
 const i18n = {
     es: {
-        startTitle: 'Aparato digestivo',
-        startSubtitle: 'Órganos y funcionamiento del aparato digestivo',
-        startAdvice: 'El aparato digestivo se encarga de <span class="highlight-keyword">digerir</span> los alimentos y absorber <span class="highlight-keyword">nutrientes</span>, para llevarlos a la sangre y que llegue a todas las partes del cuerpo<br><strong style="display:block;margin-top:.5rem;text-align:center;">¡Ánimo!</strong>',
+        startTitle: 'Aparato excretor',
+        startSubtitle: 'Órganos y funcionamiento del aparato excretor',
+        startAdvice: 'Mediante la <span class="highlight-keyword">excreción</span>, eliminamos los <span class="highlight-keyword">desechos</span> de nuestro cuerpo. En este caso, veremos el <span class="highlight-keyword">sistema urinario</span>, por el que eliminamos los desechos contenidos en la sangre. Aprende con este juego.<br><strong style="display:block;margin-top:.5rem;text-align:center;">¡Ánimo!</strong>',
         startBtn: 'Comenzar',
-        summaryTitle: 'Aparato digestivo',
+        summaryTitle: 'Aparato excretor. Sistema urinario',
         continueBtn: 'Continuar',
         hofTitle: 'Mejores puntuaciones',
         hofPos: 'Posición', hofName: 'Nombre', hofPoints: 'Puntos', hofTime: 'Tiempo',
-        game1Title: 'Identifica las partes del aparato digestivo',
-        game2Title: '¿Cómo funciona el aparato digestivo?',
+        game1Title: 'Identifica las partes del aparato excretor',
+        game2Title: '¿Cómo funciona el aparato excretor?',
         game2Subtitle: 'Ordena las fases',
         checkBtn: 'Comprobar',
         continueGameBtn: 'Continuar',
-        finalTitle: 'Aparato digestivo',
+        finalTitle: 'La excreción. Sistema urinario',
         scoreLabel: 'Puntuación:',
         timeLabel: 'Tiempo:',
         backBtn: 'Volver al menú',
@@ -450,20 +432,20 @@ const i18n = {
         msg0: 'Vaya desastre... ¿Seguro que has estudiado?'
     },
     en: {
-        startTitle: 'Digestive System',
-        startSubtitle: 'Organs and functioning of the digestive system',
-        startAdvice: 'The digestive system is responsible for <span class="highlight-keyword">digesting</span> food and absorbing <span class="highlight-keyword">nutrients</span>, to carry them to the blood and reach all parts of the body<br><strong style="display:block;margin-top:.5rem;text-align:center;">Good luck!</strong>',
+        startTitle: 'Excretory System',
+        startSubtitle: 'Organs and functioning of the excretory system',
+        startAdvice: 'Through <span class="highlight-keyword">excretion</span>, we eliminate <span class="highlight-keyword">waste</span> from our body. In this case, we will look at the <span class="highlight-keyword">urinary system</span>, through which we eliminate waste contained in the blood. Learn with this game.<br><strong style="display:block;margin-top:.5rem;text-align:center;">Good luck!</strong>',
         startBtn: 'Start',
-        summaryTitle: 'Digestive System',
+        summaryTitle: 'Excretory System. Urinary system',
         continueBtn: 'Continue',
         hofTitle: 'Best scores',
         hofPos: 'Position', hofName: 'Name', hofPoints: 'Points', hofTime: 'Time',
-        game1Title: 'Identify the parts of the digestive system',
-        game2Title: 'How does the digestive system work?',
+        game1Title: 'Identify the parts of the excretory system',
+        game2Title: 'How does the excretory system work?',
         game2Subtitle: 'Order the stages',
         checkBtn: 'Check',
         continueGameBtn: 'Continue',
-        finalTitle: 'Digestive System',
+        finalTitle: 'Excretion. Urinary system',
         scoreLabel: 'Score:',
         timeLabel: 'Time:',
         backBtn: 'Back to menu',
@@ -488,7 +470,7 @@ let isMuted = false;
 let startTime = 0;
 let timerInterval = null;
 let totalAttempts = 0;
-let totalErrors = 0; // Contador de errores cometidos (cada uno resta 100/16 puntos)
+let totalErrors = 0; // Contador de errores cometidos (cada uno resta 100/9 puntos)
 let game1Attempts = 0;
 let game2Attempts = 0;
 let currentScreen = 'start';
@@ -503,7 +485,7 @@ let game1Completed = [];
 
 // Variables para Juego 2
 let game2Shuffled = [];
-let game2Correct = [0,1,2,3,4,5,6];
+let game2Correct = [0,1,2,3,4];
 
 /* ====================================================
    SISTEMA DE AUDIO Y TTS
@@ -668,8 +650,8 @@ function buildSummary() {
     const data = summaryData[currentLang];
     
     const keywords = currentLang === 'es' 
-        ? ['bolo alimenticio', 'faringe', 'esófago', 'estómago', 'páncreas', 'hígado', 'intestino delgado', 'nutrientes', 'intestino grueso', 'heces', 'ano']
-        : ['food bolus', 'pharynx', 'oesophagus', 'stomach', 'pancreas', 'liver', 'small intestine', 'nutrients', 'large intestine', 'faeces', 'anus'];
+        ? ['sangre', 'riñones', 'vasos sanguíneos', 'sustancias de desecho', 'orina', 'uréteres', 'vejiga', 'uretra']
+        : ['blood', 'kidneys', 'blood vessels', 'waste substances', 'urine', 'ureters', 'bladder', 'urethra'];
     
     const highlightKeywords = (text) => {
         let result = text;
@@ -710,8 +692,8 @@ function initGame1() {
     totalErrors = 0;
     game1Attempts = 0;
     game1Completed = [];
-    game1OriginalOrder = [...Array(9).keys()];
-    game1Shuffled = shuffleArray([...Array(9).keys()]);
+    game1OriginalOrder = [...Array(4).keys()];
+    game1Shuffled = shuffleArray([...Array(4).keys()]);
     game1CurrentIndex = 0;
     showGame1Word();
     buildHotspots();
@@ -770,7 +752,7 @@ function checkGame1Answer(idx) {
             showGame1Word();
         }, 200);
     } else {
-        totalErrors++; // Cada error resta 100/16 puntos
+        totalErrors++; // Cada error resta 100/9 puntos
         hotspot.style.backgroundColor = '#e74c3c';
         hotspot.classList.add('shake');
         playSound('error');
@@ -803,7 +785,7 @@ function endGame1() {
    JUEGO 2: ORDENAR FASES
 ===================================================== */
 function initGame2() {
-    game2Shuffled = shuffleArray([...Array(7).keys()]);
+    game2Shuffled = shuffleArray([...Array(5).keys()]);
     document.getElementById('timerDisplay2').textContent = formatTime(Date.now() - startTime);
     document.getElementById('checkPhasesBtn').disabled = false;
     buildPhases();
@@ -868,7 +850,7 @@ document.getElementById('checkPhasesBtn').addEventListener('click', () => {
             card.classList.add('incorrect');
             card.classList.remove('correct');
             card.classList.add('shake');
-            totalErrors++; // Cada fase mal colocada resta 100/16 puntos
+            totalErrors++; // Cada fase mal colocada resta 100/9 puntos
             allCorrect = false;
         }
     });
@@ -948,7 +930,7 @@ function getElapsedSeconds() {
    PROGRESO
 ===================================================== */
 function updateProgress() {
-    const total = 16; // 9 del juego 1 + 7 del juego 2
+    const total = 9; // 4 del juego 1 + 5 del juego 2
     const game2CorrectCount = document.querySelectorAll('.phase-card.correct').length;
     const completed = game1Completed.length + game2CorrectCount;
     const percent = Math.min(100, (completed / total) * 100);
@@ -972,8 +954,8 @@ function endGame() {
 }
 
 function calcularPuntuacionFinal() {
-    // La puntuación empieza en 100 y cada error resta 100/16 puntos
-    let puntuacion = 100 - (totalErrors * (100 / 16));
+    // La puntuación empieza en 100 y cada error resta 100/9 puntos
+    let puntuacion = 100 - (totalErrors * (100 / 9));
     puntuacion = Math.round(puntuacion);
     puntuacion = Math.max(0, Math.min(100, puntuacion)); // Nunca negativa, máximo 100
     return puntuacion;
@@ -1135,7 +1117,7 @@ window.addEventListener('load', () => {
 function preloadImages() {
     return Promise.race([
         Promise.all([
-            new Promise(resolve => { const img = new Image(); img.onload = resolve; img.onerror = resolve; img.src = 'https://raw.githubusercontent.com/ManuelVS8/Audios-juegos-SCIENCE/refs/heads/main/C_MEDIO4/Nutrcici%C3%B3n%20y%20reporducci%C3%B3n/DIgestivo_juego2.png'; }),
+            new Promise(resolve => { const img = new Image(); img.onload = resolve; img.onerror = resolve; img.src = 'https://raw.githubusercontent.com/ManuelVS8/Audios-juegos-SCIENCE/refs/heads/main/C_MEDIO4/Nutrcici%C3%B3n%20y%20reporducci%C3%B3n/Excretor_juego1.png'; }),
             new Promise(resolve => { const img = new Image(); img.onload = resolve; img.onerror = resolve; img.src = 'https://raw.githubusercontent.com/ManuelVS8/Efectos_audio/refs/heads/main/Ni%C3%B1os.png'; })
         ]),
         new Promise(resolve => setTimeout(resolve, 5000))
